@@ -1,0 +1,362 @@
+[
+  {
+    "id": 1,
+    "name": "Product 1",
+    "price": "UGX 10000",
+    "image": "images/product-1.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Product 2",
+    "price": "UGX 20000",
+    "image": "images/product-2.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Product 3",
+    "price": "UGX 30000",
+    "image": "images/product-3.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Product 4",
+    "price": "UGX 40000",
+    "image": "images/product-1.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Product 5",
+    "price": "UGX 50000",
+    "image": "images/product-2.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Product 6",
+    "price": "UGX 60000",
+    "image": "images/product-3.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Product 7",
+    "price": "UGX 70000",
+    "image": "images/product-1.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Product 8",
+    "price": "UGX 80000",
+    "image": "images/product-2.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Product 9",
+    "price": "UGX 90000",
+    "image": "images/product-3.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Product 10",
+    "price": "UGX 100000",
+    "image": "images/product-1.jpg"
+  },
+  {
+    "id": 11,
+    "name": "Product 11",
+    "price": "UGX 110000",
+    "image": "images/product-2.jpg"
+  },
+  {
+    "id": 12,
+    "name": "Product 12",
+    "price": "UGX 120000",
+    "image": "images/product-3.jpg"
+  },
+  {
+    "id": 13,
+    "name": "Product 13",
+    "price": "UGX 130000",
+    "image": "images/product-1.jpg"
+  },
+  {
+    "id": 14,
+    "name": "Product 14",
+    "price": "UGX 140000",
+    "image": "images/product-2.jpg"
+  },
+  {
+    "id": 15,
+    "name": "Product 15",
+    "price": "UGX 150000",
+    "image": "images/product-3.jpg"
+  },
+  {
+    "id": 16,
+    "name": "Product 16",
+    "price": "UGX 160000",
+    "image": "images/product-1.jpg"
+  },
+  {
+    "id": 17,
+    "name": "Product 17",
+    "price": "UGX 170000",
+    "image": "images/product-2.jpg"
+  },
+  {
+    "id": 18,
+    "name": "Product 18",
+    "price": "UGX 180000",
+    "image": "images/product-3.jpg"
+  },
+  {
+    "id": 19,
+    "name": "Product 19",
+    "price": "UGX 190000",
+    "image": "images/product-1.jpg"
+  },
+  {
+    "id": 20,
+    "name": "Product 20",
+    "price": "UGX 200000",
+    "image": "images/product-2.jpg"
+  },
+  {
+    "id": 21,
+    "name": "Product 21",
+    "price": "UGX 210000",
+    "image": "images/product-3.jpg"
+  },
+  {
+    "id": 22,
+    "name": "Product 22",
+    "price": "UGX 220000",
+    "image": "images/product-1.jpg"
+  },
+  {
+    "id": 23,
+    "name": "Product 23",
+    "price": "UGX 230000",
+    "image": "images/product-2.jpg"
+  },
+  {
+    "id": 24,
+    "name": "Product 24",
+    "price": "UGX 240000",
+    "image": "images/product-3.jpg"
+  },
+  {
+    "id": 25,
+    "name": "Product 25",
+    "price": "UGX 250000",
+    "image": "images/product-1.jpg"
+  },
+  {
+    "id": 26,
+    "name": "Product 26",
+    "price": "UGX 260000",
+    "image": "images/product-2.jpg"
+  },
+  {
+    "id": 27,
+    "name": "Product 27",
+    "price": "UGX 270000",
+    "image": "images/product-3.jpg"
+  },
+  {
+    "id": 28,
+    "name": "Product 28",
+    "price": "UGX 280000",
+    "image": "images/product-1.jpg"
+  },
+  {
+    "id": 29,
+    "name": "Product 29",
+    "price": "UGX 290000",
+    "image": "images/product-2.jpg"
+  },
+  {
+    "id": 30,
+    "name": "Product 30",
+    "price": "UGX 300000",
+    "image": "images/product-3.jpg"
+  },
+  {
+    "id": 31,
+    "name": "Product 31",
+    "price": "UGX 310000",
+    "image": "images/product-1.jpg"
+  },
+  {
+    "id": 32,
+    "name": "Product 32",
+    "price": "UGX 320000",
+    "image": "images/product-2.jpg"
+  },
+  {
+    "id": 33,
+    "name": "Product 33",
+    "price": "UGX 330000",
+    "image": "images/product-3.jpg"
+  },
+  {
+    "id": 34,
+    "name": "Product 34",
+    "price": "UGX 340000",
+    "image": "images/product-1.jpg"
+  },
+  {
+    "id": 35,
+    "name": "Product 35",
+    "price": "UGX 350000",
+    "image": "images/product-2.jpg"
+  },
+  {
+    "id": 36,
+    "name": "Product 36",
+    "price": "UGX 360000",
+    "image": "images/product-3.jpg"
+  },
+  {
+    "id": 37,
+    "name": "Product 37",
+    "price": "UGX 370000",
+    "image": "images/product-1.jpg"
+  },
+  {
+    "id": 38,
+    "name": "Product 38",
+    "price": "UGX 380000",
+    "image": "images/product-2.jpg"
+  },
+  {
+    "id": 39,
+    "name": "Product 39",
+    "price": "UGX 390000",
+    "image": "images/product-3.jpg"
+  },
+  {
+    "id": 40,
+    "name": "Product 40",
+    "price": "UGX 400000",
+    "image": "images/product-1.jpg"
+  },
+  {
+    "id": 41,
+    "name": "Product 41",
+    "price": "UGX 410000",
+    "image": "images/product-2.jpg"
+  },
+  {
+    "id": 42,
+    "name": "Product 42",
+    "price": "UGX 420000",
+    "image": "images/product-3.jpg"
+  },
+  {
+    "id": 43,
+    "name": "Product 43",
+    "price": "UGX 430000",
+    "image": "images/product-1.jpg"
+  },
+  {
+    "id": 44,
+    "name": "Product 44",
+    "price": "UGX 440000",
+    "image": "images/product-2.jpg"
+  },
+  {
+    "id": 45,
+    "name": "Product 45",
+    "price": "UGX 450000",
+    "image": "images/product-3.jpg"
+  },
+  {
+    "id": 46,
+    "name": "Product 46",
+    "price": "UGX 460000",
+    "image": "images/product-1.jpg"
+  },
+  {
+    "id": 47,
+    "name": "Product 47",
+    "price": "UGX 470000",
+    "image": "images/product-2.jpg"
+  },
+  {
+    "id": 48,
+    "name": "Product 48",
+    "price": "UGX 480000",
+    "image": "images/product-3.jpg"
+  },
+  {
+    "id": 49,
+    "name": "Product 49",
+    "price": "UGX 490000",
+    "image": "images/product-1.jpg"
+  },
+  {
+    "id": 50,
+    "name": "Product 50",
+    "price": "UGX 500000",
+    "image": "images/product-2.jpg"
+  },
+  {
+    "id": 51,
+    "name": "Product 51",
+    "price": "UGX 510000",
+    "image": "images/product-3.jpg"
+  },
+  {
+    "id": 52,
+    "name": "Product 52",
+    "price": "UGX 520000",
+    "image": "images/product-1.jpg"
+  },
+  {
+    "id": 53,
+    "name": "Product 53",
+    "price": "UGX 530000",
+    "image": "images/product-2.jpg"
+  },
+  {
+    "id": 54,
+    "name": "Product 54",
+    "price": "UGX 540000",
+    "image": "images/product-3.jpg"
+  },
+  {
+    "id": 55,
+    "name": "Product 55",
+    "price": "UGX 550000",
+    "image": "images/product-1.jpg"
+  },
+  {
+    "id": 56,
+    "name": "Product 56",
+    "price": "UGX 560000",
+    "image": "images/product-2.jpg"
+  },
+  {
+    "id": 57,
+    "name": "Product 57",
+    "price": "UGX 570000",
+    "image": "images/product-3.jpg"
+  },
+  {
+    "id": 58,
+    "name": "Product 58",
+    "price": "UGX 580000",
+    "image": "images/product-1.jpg"
+  },
+  {
+    "id": 59,
+    "name": "Product 59",
+    "price": "UGX 590000",
+    "image": "images/product-2.jpg"
+  },
+  {
+    "id": 60,
+    "name": "Product 60",
+    "price": "UGX 600000",
+    "image": "images/product-3.jpg"
+  }
+]
